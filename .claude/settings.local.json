@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rpm -qa)",
+      "Bash(sudo -n dnf install -y git)",
+      "Bash(git *)",
+      "Read(//home/em7admin/.ssh/**)",
+      "Read(//home/em7admin/**)"
+    ]
+  }
+}
